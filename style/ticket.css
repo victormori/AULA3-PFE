@@ -1,0 +1,114 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #4a1f3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 18px 40px rgba(233, 30, 99, 0.25), 0 6px 16px rgba(184, 17, 82, 0.15);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid #ff4fa3; /* Detalhe em rosa */
+}
+
+/* Tipografia */
+h2, h3 {
+    color: #d81b78;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* Formulário */
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #7a3e63;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #f5b8d8;
+    background-color: #fff9fd;
+    color: #5a2a47;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 12px rgba(232, 72, 146, 0.12);
+}
+
+input:focus, select:focus {
+    border-color: #ff4fa3;
+    box-shadow: 0 0 0 4px rgba(255, 79, 163, 0.2);
+}
+
+/* Botão */
+button {
+    background-color: #ff4fa3;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #e63f90;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Resultado do Ticket */
+#ticket-resultado {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed #f2a7cd;
+    animation: fadeIn 0.5s ease-in;
+}
+
+#ticket-resultado p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+strong, mark {
+    color: #fff;
+    background: transparent;
+}
+
+#out-prazo {
+    color: #e11d74;
+    font-weight: bold;
+}
+
+/* Animação simples */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
